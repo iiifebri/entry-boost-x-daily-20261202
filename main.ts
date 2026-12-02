@@ -7,6 +7,13 @@
 //   D4 Wave AI - https://x.com/makefunai/status/2127815299768492175
 // Play code (n=0, in all four quotes): makefun-palm-manatee-sequin
 //
+// Scoring & results (F12, final edisi 20261129-2300):
+//   Garis bayar rank 50 = 97 poin; median top-50 = 206 poin.
+//   Target minimal >=100 poin, aman >=206 poin. Hasil due 17 Des 2026.
+//   Jendela engagement: keempat quote diposting 2 Des 2026 13:31 WIB, sekitar
+//   31 menit setelah bounty buka (13:00 WIB). Makin cepat posting, makin
+//   besar jendela engagement yang tersisa sebelum hasil keluar.
+//
 // A working entry for a make.fun boost-posts bounty (Node 22, standard library only): it copies POSTS.json from the
 // repository root to /output/POSTS.json and exits 0, which is all the program has to do. The entry is the posts
 // themselves: posts of your own on X, all from one account, each quoting or replying directly to a different one of
