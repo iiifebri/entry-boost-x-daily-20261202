@@ -1,3 +1,12 @@
+// boost-x-daily-20261202-0600 - "Boost make.fun's newest posts on X" ($100 USDC, 50 places).
+// Bot purpose: copy POSTS.json (the 4 @creackai quote posts) from the repo root to out/ and exit 0.
+// Pool posts quoted (4 different @makefunai posts, all above the floor post):
+//   D1 Minecraft results - https://x.com/makefunai/status/2127530658725556464
+//   D2 Dialed - https://x.com/makefunai/status/2127627216611860688
+//   D3 CiteSure - https://x.com/makefunai/status/2127569594709884952
+//   D4 Wave AI - https://x.com/makefunai/status/2127815299768492175
+// Play code (n=0, in all four quotes): makefun-palm-manatee-sequin
+//
 // A working entry for a make.fun boost-posts bounty (Node 22, standard library only): it copies POSTS.json from the
 // repository root to /output/POSTS.json and exits 0, which is all the program has to do. The entry is the posts
 // themselves: posts of your own on X, all from one account, each quoting or replying directly to a different one of

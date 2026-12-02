@@ -40,6 +40,15 @@ mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 command exits 0. `main.ts` only copies `POSTS.json` to the output directory —
 nothing it writes is scored.
 
+## Posted quotes (2 Dec 2026)
+
+Posted from @creackai as quotes, 2 Dec 2026 13:31 WIB (D1-D4, in POSTS.json order):
+
+1. https://x.com/creackai/status/2128014076458745861 (quote of Minecraft results)
+2. https://x.com/creackai/status/2128014139167768756 (quote of Dialed)
+3. https://x.com/creackai/status/2128014186383036727 (quote of CiteSure)
+4. https://x.com/creackai/status/2128014251961065647 (quote of Wave AI)
+
 ---
 
 Built on [make.fun](https://make.fun/r/kj5qgzw3)
